@@ -1,0 +1,7 @@
+{
+  "name": "ANGO-LUDI Investment Hub",
+  "description": "A high-performance neobrutalist investment platform for the Angolan market featuring daily earning tasks, VIP tiers, and real-time AI financial consulting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
